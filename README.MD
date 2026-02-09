@@ -8,6 +8,8 @@ An aesthetic non-interactive scene made in plain C with OpenGL for learning purp
 - Complex shaders for water surface and water causatics effects
 - PBR (Physics Based Renderer) materials implemented
 
+[Download](https://github.com/FenaTheSnake/opengl-scene/releases/tag/main)
+
 ## Demonstration
 
 ![Demonstration Image 1](demonstration/d1.png)
